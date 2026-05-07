@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <div class="container">
+    <div class="header">
+      <div class="tag">TASK 02 — SkillCraft Technology</div>
+      <h1>STOPWATCH</h1>
+    </div>
+
+    <div class="clock-card">
+      <div class="ring outer-ring"></div>
+      <div class="ring inner-ring"></div>
+      <div class="display">
+        <span id="hours">00</span>
+        <span class="sep">:</span>
+        <span id="minutes">00</span>
+        <span class="sep">:</span>
+        <span id="seconds">00</span>
+        <span class="ms" id="milliseconds">.000</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="resetBtn" class="btn btn-reset" onclick="resetWatch()">RESET</button>
+      <button id="startBtn" class="btn btn-start" onclick="startStop()">START</button>
+      <button id="lapBtn" class="btn btn-lap" onclick="recordLap()">LAP</button>
+    </div>
+
+    <div class="lap-section">
+      <div class="lap-header">
+        <span>LAP TIMES</span>
+        <span id="lapCount">0 laps</span>
+      </div>
+      <div class="lap-list" id="lapList">
+        <div class="no-laps">No laps recorded yet</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
